@@ -1,6 +1,6 @@
 # Financial Fraud & Risk Intelligence Platform
 
-[![CI Pipeline](https://github.com/yordanos/finance-capstone-project/actions/workflows/ci.yml/badge.svg)](https://github.com/yordanos/finance-capstone-project/actions/workflows/ci.yml)
+[![CI Pipeline](https://github.com/yordanos64/finance-capstone-project/actions/workflows/ci.yml/badge.svg)](https://github.com/yordanos64/finance-capstone-project/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Code Style: Flake8](https://img.shields.io/badge/code%20style-flake8-green.svg)](https://flake8.pycqa.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
